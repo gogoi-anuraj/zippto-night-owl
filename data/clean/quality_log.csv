@@ -1,0 +1,7 @@
+step,issue,rows_affected,fix,rows_before,rows_after
+1,Timestamps in UTC,102224,Added 5 h 30 min,340249,340249
+2,City spellings,102359,Trimmed and mapped to 4 names,340249,340249
+3,Duplicate rows,3702,Kept one row per order_id,340249,336547
+4,Refunds as negative rows,10005,Moved to a column on the original order,336547,326542
+5,Test orders,900,Removed,326542,325642
+6,Cancelled orders,8661,Removed,325642,316981
