@@ -43,7 +43,7 @@ SELECT round(100.0 * count(*) FILTER (WHERE is_night) / count(*), 2) AS night_sh
 FROM clean_orders
 WHERE since_launch;
 ```
-run_questions.py
+
 ## Q4. Average order value (GMV), night and day, since launch
 
 | period | aov |
